@@ -1,0 +1,64 @@
+{
+  "title": "Shrek Forever After",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Shrek Forever After.mp4",
+  "segmentTime": 7,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Shrek Forever After.Indonesian.srt",
+      "cues": 962,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Shrek Forever After.English.srt",
+      "cues": 1116,
+      "default": false
+    },
+    {
+      "id": "chinese_simplified",
+      "lang": "zh",
+      "label": "Chinese (Simplified)",
+      "file": "subs/chinese_simplified.vtt",
+      "sourceFile": "Shrek Forever After.Chinese (Simplified).srt",
+      "cues": 955,
+      "default": false
+    },
+    {
+      "id": "chinese_traditional",
+      "lang": "zh",
+      "label": "Chinese (Traditional)",
+      "file": "subs/chinese_traditional.vtt",
+      "sourceFile": "Shrek Forever After.Chinese (Traditional).srt",
+      "cues": 955,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt0892791",
+  "createdAt": "2026-12-19T22:33:13Z",
+  "imdbId": "tt0892791",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
